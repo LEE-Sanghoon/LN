@@ -1,0 +1,25 @@
+# macOS 기본 생성 파일
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 썸네일 및 아이콘 캐시
+Icon?
+._*
+
+# 볼륨 및 휴지통 관련 파일
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# 동기화 및 백업 파일
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
